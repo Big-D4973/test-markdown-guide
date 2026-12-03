@@ -6,7 +6,7 @@ popular markup languages.
 
 Markdown files with a `.md` extension - such as this README file -
 are automatically rendered by Git hosting services (e.g. GitHub or GitLab).
-```[cite: 4]
+[cite: 4]
 ## Bold and italic text
 
 * To render text **in bold**, surround it with `**` or `__`.
